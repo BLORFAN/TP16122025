@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Tutoriel interactif – TP Arduino & Capteurs – STI2D</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6fb;
+    margin:0;
+}
+header{
+    background:linear-gradient(90deg,#0f62fe,#42be65);
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+section{
+    margin:20px;
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+h2{color:#0f62fe;}
+h3{color:#198038;}
+img{
+    max-width:100%;
+    border-radius:10px;
+    border:2px solid #e0e0e0;
+    margin:10px 0;
+}
+ul{margin-left:20px;}
+.quiz{
+    background:#edf5ff;
+    padding:10px;
+    border-radius:8px;
+}
+button{
+    background:#0f62fe;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{background:#0043ce;}
+.answer{display:none;color:#198038;font-weight:bold;}
+footer{
+    background:#161616;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+<script>
+function showAnswer(id){
+    document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>🎓 Tutoriel interactif – TP Arduino & Capteurs</h1>
+<p>Préparation aux TP Tinkercad – STI2D</p>
+</header>
+
+<!-- ================= TP 1 ================= -->
+<section>
+<h2>🧪 TP 1 – Mesure de température (TMP36)</h2>
+
+<img src="images/tp1.png" alt="Montage Arduino TMP36">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Lire une entrée analogique</li>
+<li>Convertir une tension en température</li>
+</ul>
+
+<h3>🔧 Matériel</h3>
+<ul>
+<li>Arduino Uno</li>
+<li>Capteur TMP36</li>
+<li>Breadboard</li>
+</ul>
+
+<h3>📏 Mesures</h3>
+<p>La tension délivrée par le TMP36 est proportionnelle à la température.</p>
+
+<h3>❓ Questions</h3>
+<ul>
+<li>Quelle grandeur est mesurée ?</li>
+<li>Pourquoi utiliser <code>analogRead()</code> ?</li>
+</ul>
+
+<div class="quiz">
+<button onclick="showAnswer('a1')">Voir la réponse</button>
+<p id="a1" class="answer">✔️ Signal analogique</p>
+</div>
+</section>
+
+<!-- ================= TP 2 ================= -->
+<section>
+<h2>🧪 TP 2 – Détection de lumière (LDR)</h2>
+
+<img src="images/tp2.png" alt="Montage Arduino LDR">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Comprendre un capteur résistif</li>
+<li>Utiliser un seuil de décision</li>
+</ul>
+
+<h3>🔧 Matériel</h3>
+<ul>
+<li>LDR</li>
+<li>Résistance 10 kΩ</li>
+<li>LED</li>
+</ul>
+
+<h3>📏 Mesures</h3>
+<p>La variation de lumière entraîne une variation de tension.</p>
+
+<h3>❓ Questions</h3>
+<ul>
+<li>Pourquoi utiliser un pont diviseur ?</li>
+</ul>
+</section>
+
+<!-- ================= TP 3 ================= -->
+<section>
+<h2>🧪 TP 3 – Détection de présence (PIR)</h2>
+
+<img src="images/tp3.png" alt="Montage Arduino PIR">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Lire un signal numérique</li>
+<li>Créer une alarme</li>
+</ul>
+
+<h3>📏 Mesures</h3>
+<p>Le capteur PIR détecte les variations infrarouges dues au mouvement.</p>
+</section>
+
+<!-- ================= TP 4 ================= -->
+<section>
+<h2>🧪 TP 4 – Mesure de distance (HC-SR04)</h2>
+
+<img src="images/tp4.png" alt="Montage Arduino HC-SR04">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Mesurer une distance</li>
+<li>Utiliser le temps de propagation</li>
+</ul>
+
+<h3>📏 Mesures</h3>
+<p>La distance est calculée à partir du temps aller-retour de l’onde.</p>
+</section>
+
+<!-- ================= TP 5 ================= -->
+<section>
+<h2>🧪 TP 5 – Station météo simplifiée</h2>
+
+<img src="images/tp5.jpg" alt="Station météo Arduino">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Combiner plusieurs capteurs</li>
+<li>Analyser plusieurs grandeurs</li>
+</ul>
+</section>
+
+<!-- ================= TP 6 ================= -->
+<section>
+<h2>🧪 TP 6 – Commande automatique de ventilation</h2>
+
+<img src="images/tp6.jpg" alt="Ventilation automatique Arduino">
+
+<h3>🎯 Objectifs</h3>
+<ul>
+<li>Piloter un moteur</li>
+<li>Optimiser la consommation énergétique</li>
+</ul>
+</section>
+
+<footer>
+<p>© M. BLORFAN – Tutoriel Arduino STI2D – 2025</p>
+</footer>
+
+</body>
+</html>
